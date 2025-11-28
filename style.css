@@ -1,0 +1,138 @@
+body{
+    background-color:  #f4f4f9;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: black;
+}
+header ,footer{
+    background-color: rgb(52, 91, 130);
+    text-align: center;
+    padding: 30px 0;
+    color: white;
+   
+}
+main{
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+    max-width: 800px;
+    box-shadow:0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+section{
+    padding: 20px 0;
+}
+
+hr{
+    border: 0;
+    background: rgb(142, 122, 122);
+    height: 1px;
+    margin: 20px 0px;
+}
+
+/* Interactive Button Styling */
+.interactive-btn{
+    background-color: #2ecc71;
+    border-radius: 5px;
+    border: none;
+    padding: 10px 15px;
+    color: white;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: background-color 0.3s;
+}
+.interactive-btn:hover{
+    background-color: #117139;
+}
+/* Counter Section Styling */
+#counter-section .counter-display{
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: #dddde7;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+/* Form Styling */
+.form-group{
+    margin-bottom: 15px;
+}
+.form-group label{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.form-group  input[type="text"]{
+   width: 100%;
+   padding: 10px;
+   border: 1px solid #ccc;
+   border-radius: 4px;
+   box-sizing: border-box;/* Include padding in the element's total width and height */
+   margin-bottom: 10px;
+}
+/* Validation Feedback Styling */
+.error-message{
+    color: red;
+    font-size: 0.9em;
+    margin-top: 5px;
+}
+.status-message{
+    font-weight: bold;
+    margin-top: 15px;
+    padding: 10px;
+    border: 1px solid;
+    border-radius: 4px;
+}
+
+
+.invalid{
+    border-color: #dc3545 !important;
+    box-shadow: 0 0 5px rgba(220, 53, 69, 0.5);
+}
+/* To-Do List Styling */
+#task-list {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+#task-list li {
+    background: #ecf0f1;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.remove-btn {
+    padding: 5px 10px;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.remove-btn:hover {
+    background-color: #c0392b;
+}
+
+.todo-input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+#new-task-input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
